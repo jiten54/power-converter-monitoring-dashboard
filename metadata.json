@@ -1,0 +1,6 @@
+{
+  "name": "Power Converter Monitoring Dashboard",
+  "description": "Enterprise-grade industrial monitoring dashboard for scientific and research facility power converters with real-time analytics, alarm history, maintenance schedules, and role-based access control.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
